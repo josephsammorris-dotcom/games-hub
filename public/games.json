@@ -1,5 +1,14 @@
 [
   {
+    "id": "buzzer-quiz",
+    "title": "Buzzer Quiz",
+    "description": "",
+    "url": "https://buzzer-quiz.josephsammorris.workers.dev",
+    "repo": "https://github.com/josephsammorris-dotcom/buzzer-quiz",
+    "created": "2026-12-04T10:33:00Z",
+    "updated": "2026-12-04T10:56:30Z"
+  },
+  {
     "id": "cocktail-shack",
     "title": "Cocktail Shack",
     "description": "",
@@ -25,5 +34,14 @@
     "repo": "https://github.com/josephsammorris-dotcom/hotel-game",
     "created": "2026-10-24T20:47:44Z",
     "updated": "2026-10-26T22:08:29Z"
+  },
+  {
+    "id": "midnight-manor-mystery",
+    "title": "Midnight Manor Mystery",
+    "description": "",
+    "url": "https://midnight-manor-mystery.josephsammorris.workers.dev",
+    "repo": "https://github.com/josephsammorris-dotcom/midnight-manor-mystery",
+    "created": "2026-12-04T10:36:34Z",
+    "updated": "2026-12-04T10:37:19Z"
   }
 ]
